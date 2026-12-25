@@ -1,0 +1,11 @@
+{
+    "name": "Digital",
+    "alias": "digital",
+    "description": "Digital \u2014 a thin child of the Base template.",
+    "keywords": [],
+    "priority": 100,
+    "providers": [
+        "Templates\\Digital\\Providers\\DigitalTemplateServiceProvider"
+    ],
+    "files": []
+}

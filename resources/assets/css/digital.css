@@ -1,0 +1,178 @@
+/* =============================================================================
+   Digital template — identity CSS (standalone).
+   Ported from the legacy Digital template (Big-based company template):
+   dark full-height hero, blurred dark sticky header, feature/content icon sizes,
+   pill buttons and footer. Everything scoped under body.Digital so it cannot
+   leak into the admin or other templates. Colours come from design-vars.css.
+   ============================================================================= */
+
+body.Digital {
+    font-family: var(--mw-font-family-sans-serif, Jost, sans-serif);
+    color: #000;
+    background: #fff;
+}
+
+body.Digital img {
+    max-width: 100%;
+}
+
+/* ---- Header / navigation (dark, blurred, sticky) ---- */
+body.Digital .mw-header-digital {
+    position: sticky;
+    top: 0;
+    z-index: 30;
+    background: #0e152e;
+    backdrop-filter: saturate(180%) blur(20px);
+}
+
+body.Digital .mw-header-digital .mw-header-inner {
+    min-height: 84px;
+}
+
+body.Digital .mw-header-digital a {
+    color: #ffffff;
+}
+
+body.Digital .mw-header-digital .nav-link,
+body.Digital .mw-header-digital ul li a {
+    color: #ffffff;
+    transition: .3s;
+}
+
+body.Digital .mw-header-digital .nav-link:hover,
+body.Digital .mw-header-digital ul li a:hover,
+body.Digital .mw-header-digital ul li.active > a {
+    color: var(--mw-header-link-hover-color, #f4a261);
+    opacity: .85;
+}
+
+body.Digital .mw-header-digital .navbar-toggler,
+body.Digital .mw-header-digital .navbar-toggler-icon {
+    filter: invert(1);
+}
+
+/* ---- Hero (legacy header/skin-1: dark background image + overlay) ---- */
+body.Digital .mw-hero-digital {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    color: #fff;
+}
+
+body.Digital .mw-hero-digital .mw-hero-overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.38);
+    z-index: 0;
+}
+
+body.Digital .mw-hero-digital .container {
+    position: relative;
+    z-index: 1;
+}
+
+body.Digital .mw-hero-digital h1 {
+    color: #fff;
+    font-size: var(--mw-heading-one, 64px);
+    line-height: 1.1;
+    margin-bottom: 1.5rem;
+}
+
+body.Digital .mw-hero-digital p {
+    color: #fff;
+    font-size: 20px;
+    margin-bottom: 2rem;
+}
+
+/* ---- Section rhythm ---- */
+body.Digital .mw-section {
+    padding-top: 5rem;
+    padding-bottom: 5rem;
+    background-color: var(--mw-section-background-color, #fff);
+}
+
+body.Digital .mw-section h2,
+body.Digital .mw-section h3,
+body.Digital .mw-section h4,
+body.Digital .mw-section h5 {
+    color: var(--mw-heading-color, #000);
+}
+
+/* ---- Feature icons (legacy features-skin-2-icons: 48px) ---- */
+body.Digital .mw-feature-icon {
+    font-size: 48px;
+    line-height: 1;
+    color: var(--mw-primary-color, #f4a261);
+}
+
+body.Digital .mw-feature-icon:before {
+    color: var(--mw-primary-color, #f4a261);
+}
+
+/* ---- Content icon (legacy icon-size-64px) ---- */
+body.Digital .mw-content-icon {
+    font-size: 64px;
+    line-height: 1;
+    color: var(--mw-primary-color, #f4a261);
+}
+
+body.Digital .mw-content-icon:before {
+    color: var(--mw-primary-color, #f4a261);
+}
+
+/* ---- Footer (legacy footers/skin-19) ---- */
+body.Digital .mw-footer-digital {
+    background: #0e152e;
+    color: #cfd6e6;
+    padding-top: 4rem;
+    padding-bottom: 2rem;
+}
+
+body.Digital .mw-footer-digital a,
+body.Digital .mw-footer-digital p,
+body.Digital .mw-footer-digital small {
+    color: #cfd6e6;
+}
+
+body.Digital .mw-footer-digital a:hover {
+    color: var(--mw-footer-primary-color, #f4a261);
+}
+
+body.Digital .mw-footer-digital .mw-footer-heading {
+    color: #ffffff;
+    font-weight: 700;
+}
+
+body.Digital .mw-footer-digital ul {
+    list-style: none;
+    padding-left: 0;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4px 18px;
+}
+
+body.Digital .mw-footer-bottom {
+    border-top: 1px solid rgba(255, 255, 255, 0.12);
+    margin-top: 2.5rem;
+    padding-top: 1.5rem;
+}
+
+/* ---- Back to top ---- */
+body.Digital #to-top {
+    position: fixed;
+    right: 20px;
+    bottom: 20px;
+    z-index: 40;
+    display: none;
+}
+
+@media (max-width: 991.98px) {
+    body.Digital .mw-hero-digital h1 {
+        font-size: 40px;
+    }
+}
