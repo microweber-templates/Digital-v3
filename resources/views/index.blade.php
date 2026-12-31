@@ -54,9 +54,9 @@ description: Home
                 <div class="container text-center">
                     <div class="row">
                         <div class="col-12 col-lg-10 mx-auto">
-                            <h1>Describe your company</h1>
-                            <p>Describe your company and services with few words and explain why you are the best choice.</p>
-                            <a class="btn btn-primary btn-lg px-5" href="#features">Call to action</a>
+                            <h1>Growth-Driven Digital Marketing</h1>
+                            <p>We design, launch and scale brands online with bold creative, sharp strategy and campaigns built to deliver measurable results.</p>
+                            <a class="btn btn-primary btn-lg px-5" href="#features">Start a project</a>
                         </div>
                     </div>
                 </div>
@@ -67,23 +67,23 @@ description: Home
                 <div class="container">
                     <div class="row text-center">
                         <div class="col-12 col-lg-8 mx-auto">
-                            <h4>The Feature Title</h4>
+                            <h4>What We Do Best</h4>
                         </div>
                     </div>
                     <div class="row text-center mt-5">
                         <div class="col-12 col-md-6 col-lg-4 mx-auto mb-5 text-center">
                             <i class="mw-feature-icon mb-3 mw-micon-Add-User"></i>
-                            <p class="mt-3">To get started in learning how to observe the stars much better, there are some basic things.</p>
+                            <p class="mt-3">Web design and development that turns visitors into customers, with fast, beautiful sites built around your goals.</p>
                             <a class="btn btn-outline-primary btn-md mt-2" href="#features">Learn More</a>
                         </div>
                         <div class="col-12 col-md-6 col-lg-4 mx-auto mb-5 text-center">
                             <i class="mw-feature-icon mb-3 mw-micon-Add-UserStar"></i>
-                            <p class="mt-3">To get started in learning how to observe the stars much better, there are some basic things.</p>
+                            <p class="mt-3">Brand identity and creative campaigns that make you unforgettable and keep your message consistent across every channel.</p>
                             <a class="btn btn-outline-primary btn-md mt-2" href="#features">Learn More</a>
                         </div>
                         <div class="col-12 col-md-6 col-lg-4 mx-auto mb-5 text-center">
                             <i class="mw-feature-icon mb-3 mw-micon-Administrator"></i>
-                            <p class="mt-3">To get started in learning how to observe the stars much better, there are some basic things.</p>
+                            <p class="mt-3">SEO, content and social media strategy that grows your reach, drives qualified traffic and proves its return.</p>
                             <a class="btn btn-outline-primary btn-md mt-2" href="#features">Learn More</a>
                         </div>
                     </div>
@@ -95,8 +95,8 @@ description: Home
                 <div class="container text-center">
                     <div class="row">
                         <div class="col-12 col-lg-10 mx-auto">
-                            <h1>Share your story <br> with a video</h1>
-                            <p>Authenticity is key. <br> Share your journey, your passion, and the real reason behind your venture. <br> People connect with genuine stories.</p>
+                            <h1>See our work <br> in motion</h1>
+                            <p>Great campaigns start with great ideas. <br> Watch how we turn strategy into creative that gets attention. <br> Real brands, real growth, real results.</p>
                             <div class="mt-4">
                                 <module type="video" template="default" url="{{ template_asset('videos/example.mp4') }}" height="500" id="digital-video"/>
                             </div>
@@ -120,8 +120,8 @@ description: Home
                             <div class="mb-4">
                                 <i class="mw-content-icon mw-micon-Anchor"></i>
                             </div>
-                            <h3>Your Story Should Evolve Over Time</h3>
-                            <p class="mb-3">Update your audience on new developments and how <br> you're overcoming challenges.</p>
+                            <h3>Your Brand Should Keep Growing</h3>
+                            <p class="mb-3">We track every campaign, test what works <br> and keep optimizing so your results compound.</p>
                         </div>
                     </div>
                 </div>
@@ -139,8 +139,8 @@ description: Home
                 <div class="container">
                     <div class="row text-center">
                         <div class="col-12 col-lg-8 mx-auto">
-                            <h5>Pictures In The Sky</h5>
-                            <p>The $79 iWork &rsquo;08 appears to be a good deal for anyone needing an affordable office suite for the Mac. Apple has finally added a spreadsheet application. At first glance, Numbers is an elegant no-brainer for anyone migrating from Microsoft Excel.</p>
+                            <h5>Results Our Clients Talk About</h5>
+                            <p>From rebrands to full-funnel campaigns, we help ambitious companies earn more traffic, more leads and more revenue. Here is what they say about working with us.</p>
                         </div>
                     </div>
                     <div class="mt-4">
@@ -156,8 +156,8 @@ description: Home
         <div class="container-fluid">
             <div class="row text-md-start text-center">
                 <div class="col-lg-5 col-12 mb-4 edit" field="digital-footer-about" rel="global">
-                    <p class="mw-footer-heading">Website Builder and CMS</p>
-                    <small>Microweber is a website builder and content management system of new generation.</small>
+                    <p class="mw-footer-heading">Digital Marketing Agency</p>
+                    <small>Creative strategy, design and performance marketing that grow your brand.</small>
                     <div class="mt-3">
                         <module type="menu" name="footer_menu" template="simple" id="digital-footer-menu"/>
                     </div>
